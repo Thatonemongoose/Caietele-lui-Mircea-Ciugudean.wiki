@@ -6,4 +6,4 @@ Toate cântările sunt scrise în programul Musescore și publicate pe site-ul m
 
 Adresa: https://musescore.com/user/46042688/sets/14140841?page=2#main-content
 
-Începând cu 01.09.2026 primele 100 de cântări au fost deja transcrise complet. Cântările nr. 48 și 56 nu au putut fi transscrise din cauza lipsei parțiale a paginilor manuscrisului.
+Începând cu 01.09.2026 primele 100 de cântări au fost deja transcrise. Cântările nr. 48 și 56 nu au putut fi transscrise din cauza lipsei parțiale a paginilor manuscrisului.

@@ -9,3 +9,5 @@ Adresa paginii de profil de pe musescore.com: https://musescore.com/user/4604268
 
 Începând cu 01.09.2026 primele 100 de cântări au fost deja transcrise. Cântările nr. 48 și 56 nu au putut fi transscrise din cauza lipsei parțiale a paginilor manuscrisului.
 Am început transcrierea lor în prima versiune a Musescore din anul 2026. La data de 18.09.2026 partiturile de după nr. 100 sunt scrise doar în versiunea 4.6.5.
+
+18.09.2026: Licența a fost adăugată, aceeași care există și la manuscrise.

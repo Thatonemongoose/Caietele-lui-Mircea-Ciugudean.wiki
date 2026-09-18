@@ -2,7 +2,7 @@ Există aproximativ 2000 de cântări în repertoriul lui Mircea Ciugudean. Manu
 
 Adresa: https://archive.org/details/caiete-ciugudean-mircea/Caiete%20Mircea%20Ciugudean/1-100/
 
-Toate cântările sunt scrise în programul Musescore și publicate pe site-ul musescor.com gratuit spre a fi mai ușor de învățat.
+Toate cântările sunt scrise în programul Musescore și publicate pe site-ul musescore.com gratuit spre a fi mai ușor de învățat.
 
 Adresa: https://musescore.com/user/46042688/sets/14140841?page=2#main-content
 

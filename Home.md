@@ -11,3 +11,5 @@ Adresa paginii de profil de pe musescore.com: https://musescore.com/user/4604268
 Am început transcrierea lor în prima versiune a Musescore din anul 2026. La data de 18.09.2026 partiturile de după nr. 100 sunt scrise doar în versiunea 4.6.5.
 
 18.09.2026: Licența a fost adăugată, aceeași care există și la manuscrise.
+
+05.11.2026: Cântările de la 101 la 200 au fost scrise și încărcate.
